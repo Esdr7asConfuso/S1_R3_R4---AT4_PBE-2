@@ -1,0 +1,223 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: S1_R3_R4
+meta:
+  id: wrk_e2b36ce867ab4d6d95e8c5757040107a
+  created: 1774888193558
+  modified: 1774888193558
+  description: ""
+collection:
+  - name: Produtos
+    meta:
+      id: fld_0e9b9e681b6d428487f28d09d78bfbf7
+      created: 1774896036036
+      modified: 1777287990482
+      sortKey: -1774896036036
+      description: ""
+  - name: Categorias
+    meta:
+      id: fld_e3ed6ac0f9fa4133aedbb59d725eb600
+      created: 1774896070259
+      modified: 1774896070259
+      sortKey: -1774896070259
+      description: ""
+  - name: Clientes
+    meta:
+      id: fld_06e9f42ac12941d39a4cefd7b69b816f
+      created: 1776082914130
+      modified: 1776083120101
+      sortKey: -1776082918337
+      description: ""
+  - name: Telefones
+    meta:
+      id: fld_cdbb66cbbb444bcca99fa059dd52958d
+      created: 1776083317630
+      modified: 1776083320477
+      sortKey: -1776083317630
+      description: ""
+  - name: Pedidos
+    meta:
+      id: fld_15f66f2895744039a340adaf09fc2c24
+      created: 1777901991530
+      modified: 1777907924775
+      sortKey: -1777901991530
+      description: ""
+    children:
+      - url: localhost:8080/pedidos
+        name: Ver todos os Pedidos
+        meta:
+          id: req_dc3941e2f63b4df086a27bc6881fa48e
+          created: 1777901996762
+          modified: 1777912786755
+          isPrivate: false
+          description: ""
+          sortKey: -1777901996762
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8080/pedidos/
+        name: Criar Pedidos
+        meta:
+          id: req_e870ae3d06ed448ca06e51f65f0e4289
+          created: 1777902003491
+          modified: 1777913012714
+          isPrivate: false
+          description: ""
+          sortKey: -1777902003491
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"clienteId": 15,
+            	"Status": "ABERTO",
+            	"itens":[{
+            		"produtoId":2,
+            		"quantidade":2,
+            		"valorItem": 12.00
+            	}]
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8080/pedidos/1
+        name: Deletar Pedidos
+        meta:
+          id: req_7e5cdd348938402d966f99cc3c7d7d55
+          created: 1777907931708
+          modified: 1777912794344
+          isPrivate: false
+          description: ""
+          sortKey: -1777907931708
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8080/pedidos/1
+        name: Editar Status
+        meta:
+          id: req_075bfd58915f42e98d5e6c9bbb5e2c33
+          created: 1777908228185
+          modified: 1777912806912
+          isPrivate: false
+          description: ""
+          sortKey: -1777908228185
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"clienteId": 15,
+            	"itens":[{
+            		"produtoId":2,
+            		"quantidade":1,
+            		"valorItem": 12.00
+            	}]
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: ""
+        name: Editar Status
+        meta:
+          id: req_b4076e849bdd4e4a828ead45edf278f3
+          created: 1777912753541
+          modified: 1777912817740
+          isPrivate: false
+          description: ""
+          sortKey: -1777912753541
+        method: PUT
+        headers:
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8080/pedidos
+        name: Criar Item
+        meta:
+          id: req_a6f96a843f604b9595a5ce3e8d0997c8
+          created: 1777912761207
+          modified: 1777912842600
+          isPrivate: false
+          description: ""
+          sortKey: -1777912761207
+        method: POST
+        headers:
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_bca24de179acab0c07e600e6a74c064a60d84060
+    created: 1774888193581
+    modified: 1774888193581
+environments:
+  name: Base Environment
+  meta:
+    id: env_bca24de179acab0c07e600e6a74c064a60d84060
+    created: 1774888193567
+    modified: 1774888193567
+    isPrivate: false
